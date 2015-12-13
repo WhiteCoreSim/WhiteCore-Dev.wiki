@@ -7,6 +7,7 @@
 * Clickable links to show on WorldMap and inviewer links
 
 ***
+_Logged In Users:_
 
 * Create Events / Classifieds / Groups
 
