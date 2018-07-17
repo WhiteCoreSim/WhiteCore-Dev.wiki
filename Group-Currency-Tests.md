@@ -1,0 +1,1 @@
+This page holds all the tests that need to be performed to check out the Group Currency status at this moment
